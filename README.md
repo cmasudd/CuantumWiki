@@ -75,16 +75,28 @@ Re-compila los C3 y recarga la web para aplicar los cambios del modelo.
 - **Precisión:** ~100% en validación con Datasets Mixtos limpios.
 - **Clases:** `neutral`, `positivo`, `urgente`, `molesto`, `formal`.
 
----
 
-## 📜 Licencia & Descargo de Responsabilidad
+## Licenciamiento propuesto — en revisión
 
-**Autor:** Alejandro Rebolledo ([arebolledo@udd.cl](mailto:arebolledo@udd.cl))
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
 
-El código base se distribuye bajo la licencia **MIT** (ver archivo `LICENSE`).
+El archivo [`LICENSE`](LICENSE) existente (MIT) no se modifica y sigue
+vigente mientras la revisión no concluya.
 
-**Disclaimer / Descargo de Responsabilidad:**  
-Este software se proporciona "tal cual" (*AS IS*), sin ningún tipo de garantía expresa o implícita, incluyendo, pero no limitándose a, las garantías implícitas de comerciabilidad, idoneidad para un propósito particular y no infracción.  
-En ningún caso el autor será responsable por cualquier reclamación, daño directo, indirecto, incidental, especial, ejemplar o consecuente (incluyendo, pero no limitándose a, la pérdida de uso, datos o beneficios; o interrupción del negocio) cualquiera que sea la causa y bajo cualquier teoría de responsabilidad, ya sea por contrato, responsabilidad estricta o agravio, que surja del uso de este software.
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
 
-El uso, implementación o modificación de este sistema de IA y arquitectura distribuida para fines críticos, comerciales o de producción es responsabilidad entera y exclusiva del usuario final.
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
